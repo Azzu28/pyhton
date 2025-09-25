@@ -1,0 +1,4 @@
+#remove an element from the list
+fruits=['apple','banana','mango','grapres']
+fruits.remove('banana')
+print(fruits)

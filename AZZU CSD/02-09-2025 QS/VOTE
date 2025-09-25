@@ -1,0 +1,8 @@
+# program: AGE CHECKING
+
+age = int(input("Enter your age: "))  # Step 1: ENTER YOUR AGE
+
+if age >= 18:
+    print("Eligible to vote")  # Step 2: age is enough IF ABOVE 18
+else:
+    print("Not eligible to vote")  # Step 3: age is insufficient IF BELOW 288

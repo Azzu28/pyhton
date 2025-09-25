@@ -1,0 +1,6 @@
+#list-> set ( remove duplicates)
+#use a set when only unique values aer needed.
+mty_list = [1,2,2,3,3,4]
+my_set = set(mty_list)
+print(my_set) #output;{1,2,3,4,}
+print(type(my_set))

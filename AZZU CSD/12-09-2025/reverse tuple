@@ -1,0 +1,3 @@
+#Reverse turple
+fruits =('apple','banana','mango','grapes','orange')
+print(fruits[::-1])#output:('orange,'grapes','mango','banana','apple')

@@ -1,0 +1,5 @@
+#.index()->Find the index of the fisrt occurrence of an element to find out the place of element like 0 means the first elemts,1,2,....-1 is the last place of the elements
+#example:
+fruits = ('apple','banana','mango','apple')
+index_apple = fruits.index('apple')
+print(index_apple)

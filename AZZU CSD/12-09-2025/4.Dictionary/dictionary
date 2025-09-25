@@ -1,0 +1,3 @@
+Collection of key-value pairs,unordered nut accessed by key.
+-> stores data as key -value pairs.
+keys are unique and used to access correspondinig

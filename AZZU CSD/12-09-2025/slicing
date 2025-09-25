@@ -1,0 +1,7 @@
+#step slicing:Every second element
+fruits =('apple','banana','mango','grapes','orange')
+print(fruits[1::3])
+print(fruits[:3])
+print(fruits[2:])
+print(fruits[::2])#step slicing:every second elemnts #output:('apple','mango','orange')
+print(fruits[::-1])#reverse turple #output:('orange','grapes','mango','banana','apple)

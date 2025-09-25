@@ -1,0 +1,11 @@
+#write a code to input 3 side of a triangle and check its a equalateral(3 sides equal), isoslelas(2 sides equal)and scalar( if no sides equal)
+
+side1=int(input("enter first side: "))
+side2=int(input("enter first side: "))
+side3=int(input("enter first side: "))
+if side1==side2 ==side3:
+   print("equilateral triangle")
+elif side1==side2 or side1==side3:
+    print("isosceles triangle")
+else:
+    print("scalar triangle")

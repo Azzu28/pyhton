@@ -1,0 +1,15 @@
+temp = input("Enter temperature in Celsius: ") # inter your're temperature
+
+try:
+    temp = float(temp) 
+
+    if temp < 20:
+        print("Cold")
+    elif temp <= 35:
+        print("Warm")
+    else:
+        print("fever")
+
+except:
+    print("Please enter a number.")
+

@@ -1,0 +1,9 @@
+# print prime no from 10 to 500 using whileloops
+for num in range(10,500):
+    prime= True
+    for i in range(2,num):
+        if num % i == 0:
+            prime = False
+            break
+    if prime:
+         print(num,end=" ")

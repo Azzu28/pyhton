@@ -1,0 +1,9 @@
+b = int(input("Balance: "))
+w = int(input("Withdraw: "))
+
+if w > b:
+    print("No money")
+elif w % 100 != 0:
+    print("Only 100s")
+else:
+    print("OK. Left:", b - w)

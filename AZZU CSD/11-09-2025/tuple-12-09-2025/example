@@ -1,0 +1,13 @@
+
+# Prompt the user to input a color
+user_color = input("Write the colour: ")#.lower()
+
+# Define a tuple of available colors
+colours = ('red', 'blue', 'green', 'black')
+
+# Check if the user's input is in the list of colours
+if user_color in colours:
+    print('The colour is there.')
+else:
+    print('Colour not there.')
+

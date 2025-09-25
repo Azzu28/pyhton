@@ -1,0 +1,15 @@
+whta is an array ?
+An array is a data structure that stores multiple items of the same data type in a contiguous memory blocks 
+or 
+An array in a collection of similar data type
+
+Advantages of array:
+> fixed data type
+>fast access
+>bettter for numerical data 
+>suitable for low-level operations
+
+important nots:
+.arrayis not designed for full strings(only single characters)
+
+.for multiple strings use lists instead of arrays

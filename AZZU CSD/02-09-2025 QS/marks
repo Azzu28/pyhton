@@ -1,0 +1,14 @@
+marks = int(input("Enter marks (0-100): "))
+
+if marks < 0 or marks > 100:
+    print("Invalid input! Marks should be between 0 and 100.")
+elif marks < 35:
+    print("Fail")
+elif marks <= 59:
+    print("Pass")
+elif marks <= 83:
+    print("Distinction")
+else:
+    print("1st Class")
+ 
+

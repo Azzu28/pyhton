@@ -1,0 +1,7 @@
+
+from functools import reduce
+def add(x,y):
+    return x+y
+number =[1,2,3,4,5]
+sum_numbers = reduce( add, number)
+print(sum_numbers)

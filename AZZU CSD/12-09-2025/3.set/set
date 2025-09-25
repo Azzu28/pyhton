@@ -1,0 +1,4 @@
+Collection of unordered,unique elements.
+-> unortdered:No specific order of elements
+->mulable:You can add or remove elements
+-> No dulicates allowed: Automatically removes dulicates entries

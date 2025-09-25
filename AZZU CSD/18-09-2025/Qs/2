@@ -1,0 +1,11 @@
+#swap two variables using assignment operatiors (+=,-=)without using a third variable
+a = 5
+b = 3
+
+a += b  
+b = a - b  
+a -= b 
+
+print("a:", a )
+print("b:", b)
+

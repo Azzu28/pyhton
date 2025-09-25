@@ -1,0 +1,12 @@
+student ={ 'name':'Azzu',
+'age':17,
+'grade':'B',
+'Insta id': 'offx.azzu.x',
+'college': ' Malla Reddy College',
+'branch': 'MRSET',}
+#access value by key
+print(student['name'])#output:jphn
+#add new key- values
+student['course']='CSD'
+student['section']='C'
+print(student)

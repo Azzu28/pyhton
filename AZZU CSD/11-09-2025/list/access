@@ -1,0 +1,4 @@
+#access element from a list
+fruits=['apple','banana','mango','grapes','orange']
+print(fruits[0])#output will be the first element(apple)
+print(fruits[-1])#output will be the last element(orange)

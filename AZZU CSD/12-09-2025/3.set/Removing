@@ -1,0 +1,4 @@
+#rempoving elements
+unique_number=['1','2','3','4','5']
+unique_number.remove('2')
+print(unique_number)

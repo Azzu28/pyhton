@@ -1,0 +1,4 @@
+#Tuple -> list
+#use a list when you need to modify the elements later,
+my_tuple = (5,6,7)
+my_list = list(my_tuple)

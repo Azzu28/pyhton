@@ -1,0 +1,4 @@
+#sort the list for any random no it will be in the from of ascending order
+Number=[5,2,9,1,7]
+Number.sort()
+print(Number)
